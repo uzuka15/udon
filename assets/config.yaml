@@ -1,10 +1,7 @@
-webrtc:
-  key: eab7e758-4197-4a34-96a8-cdd741b1b2a3  #Your SkyWay API key
-  config: #未使用
-    iceServers: #未使用
-      - url: stun:stun.skyway.io:3478
-      - url: turn:homeo@turn.bistri.com:80
-        credential: homeo
-password: 
-  pass: password
+backend:
+  mode: skyway2023 #'skyway2023' or 'skyway'
+  url: https://udonarium-backend.uzuka.workers.dev
+webrtc: #非推奨（旧SkyWay）
+  key: aaaaaaaa-bbbb-ccccc-dddd-eeeeeeeeeeee #[deprecated] Your (old) SkyWay API key
+app: #未使用
 dice: #未使用
